@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mininterface
-  version: "1.4.0"
+  version: "1.4.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/mininterface-${{ version }}.tar.gz
-  sha256: 0ed57f57e45974211c8a4c82fe857e3fdc04152715ee5f7d42cb24f1e2fb3758
+  sha256: 8c4f322631f87cf0dc61b205e1fd2ddb94fce3cd03ef9152dc5f15826c29b172
 
 build:
   number: 0
